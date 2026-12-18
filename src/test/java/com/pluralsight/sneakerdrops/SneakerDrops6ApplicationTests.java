@@ -8,3 +8,6 @@ class SneakerDrops6ApplicationTests {
 
     @Test
     void contextLoads() {
+    }
+
+}

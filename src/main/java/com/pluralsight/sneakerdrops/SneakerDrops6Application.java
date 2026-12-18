@@ -7,4 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class SneakerDrops6Application {
 
     public static void main(String[] args) {
-        SpringApplication.run(SneakerDrops6Application.class, args
+        SpringApplication.run(SneakerDrops6Application.class, args);
+    }
+
+}
